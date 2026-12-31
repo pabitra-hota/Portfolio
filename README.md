@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="Orange punched card for my first website, plain HTML and CSS" width="640"></p>
+<p align="center"><img src="docs/banner.svg" alt="Punched card for my first website, plain HTML and CSS" width="640"></p>
 
 <p align="center">
   <a href="https://pabitra-hota.github.io/Portfolio/">Live site</a> |
